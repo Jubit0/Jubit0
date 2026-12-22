@@ -13,8 +13,10 @@ Trabalho na interseção de operações, processos e dados: mapeio e melhoro pro
 
 ## Projetos em destaque
 
-- **Minha Vez** — protótipo web de acompanhamento de fila e agendamento em clínicas, com fluxos para paciente e profissional.
-- **Linktree Rebeca Rolim Confeitaria** — página de links para um negócio real de confeitaria, feita para centralizar contato e encomendas.
+- **[Conciliação de faturamento em SQL](https://github.com/Jubit0/conciliacao-sql)** — realizado × cobrado com dados sintéticos: receita não faturada, cobranças órfãs, divergências e glosas, com joins, CTEs e window functions.
+- **[Automação Python → Excel](https://github.com/Jubit0/automacao-python-excel)** — consolida CSVs mensais de vendas com sujeira típica de exportação e gera relatório Excel formatado, com auditoria das linhas descartadas.
+- **[Minha Vez](https://github.com/Jubit0/TDE-Gestao)** — protótipo web de acompanhamento de fila e agendamento em clínicas, com fluxos para paciente e profissional.
+- **[Linktree Rebeca Rolim Confeitaria](https://github.com/Jubit0/Linktree-R-R-Confeitaria)** — página de links para um negócio real de confeitaria, feita para centralizar contato e encomendas.
 
 ## Contato
 
