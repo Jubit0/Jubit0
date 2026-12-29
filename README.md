@@ -1,3 +1,5 @@
+![João Victor — Dev e Analista de Processos e Dados](capa-github.png)
+
 # João Victor Rolim Fernandes
 
 **Dev e Analista de Processos e Dados** · Juazeiro do Norte/CE
